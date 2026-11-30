@@ -25,7 +25,7 @@
  Lab       Proxmox homelab, self-hosting
  Shell     bash, PowerShell
  Status    open to new connections
- Uptime    <!--UPTIME:START-->832 days (since 19.08.2024)<!--UPTIME:END-->
+ Uptime    <!--UPTIME:START-->833 days (since 19.08.2024)<!--UPTIME:END-->
 ```
 
 <br />
